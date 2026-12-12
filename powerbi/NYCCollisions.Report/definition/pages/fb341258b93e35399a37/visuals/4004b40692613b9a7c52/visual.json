@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "4004b40692613b9a7c52",
+  "position": {
+    "x": 950,
+    "y": 16,
+    "z": 4000,
+    "height": 104,
+    "width": 290,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Crashes"
+                    }
+                  },
+                  "Property": "Coordinate coverage"
+                }
+              },
+              "queryRef": "Crashes.Coordinate coverage",
+              "nativeQueryRef": "Coordinate coverage",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

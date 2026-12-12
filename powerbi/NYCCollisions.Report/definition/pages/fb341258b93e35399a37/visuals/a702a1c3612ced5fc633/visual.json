@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "a702a1c3612ced5fc633",
+  "position": {
+    "x": 640,
+    "y": 16,
+    "z": 3000,
+    "height": 104,
+    "width": 290,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Crashes"
+                    }
+                  },
+                  "Property": "People killed"
+                }
+              },
+              "queryRef": "Crashes.People killed",
+              "nativeQueryRef": "People killed",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

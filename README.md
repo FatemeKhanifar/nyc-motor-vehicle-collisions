@@ -42,6 +42,14 @@ To use an existing city CSV export, append `--input path/to/crashes.csv` to the 
 
 May had the most reported crashes in the snapshot, with 8,195. Missing borough affected 28.6% of records, so borough comparisons describe the subset with recorded geography. Coordinates passed the screening bounds for 91.6% of crashes. These figures describe crash records in one snapshot. The publisher may amend the records, and traffic-exposure denominators are unavailable.
 
-SQL Server reconciled the primary totals to the normalized CSV. Month, borough, and weekday/hour groups also reconciled to all 91,305 crash records. Power BI implementation and refresh are pending.
+SQL Server reconciled the primary totals to the normalized CSV. Month, borough, and weekday/hour groups also reconciled to all 91,305 crash records.
 
 The case-study framing follows the [Analyst Builder project catalog](https://analystbuilder.com/projects). The extract, SQL verification and [Persian interview guide](INTERVIEW_GUIDE_FA.md) were developed with AI assistance.
+
+## Power BI report
+
+Open [NYCCollisions.pbip](powerbi/NYCCollisions.pbip) in standard Power BI Desktop and refresh. The source-controlled model embeds an aggregate of the verified 2024 snapshot by month, weekday, local hour and borough. The timing page has crash, injury, fatality and coordinate-coverage cards with month and borough slicers. The geography page uses five approximate borough centroids sized by reported crashes. UNKNOWN contributes to the bar chart and citywide totals and has no plotted centroid. The addresses and event coordinates stay out of the report artifact.
+
+A temporary Power BI tabular model refreshed and ran [verify.dax](powerbi/verify.dax), returning 91,305 crashes, 54,024 injuries, 267 fatalities and 91.65% screened coordinate coverage. All twelve DAX monthly counts matched the SQL Server output. Monitor changes when refreshing the underlying NYC source. The visual definitions passed Microsoft schema validation. Standard Desktop canvas rendering and online basemap verification remain pending.
+
+This portfolio implementation was developed and verified with AI assistance beginning on 12 December 2026. Its Git history reflects that work and does not include an earlier recovered repository.

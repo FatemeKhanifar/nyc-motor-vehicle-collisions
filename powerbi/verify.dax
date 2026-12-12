@@ -1,0 +1,10 @@
+EVALUATE
+ROW (
+    "Reported crashes", [Reported crashes],
+    "People injured", [People injured],
+    "People killed", [People killed],
+    "Coordinate coverage", [Coordinate coverage]
+)
+EVALUATE
+SUMMARIZECOLUMNS (Crashes[Month], "Reported crashes", [Reported crashes])
+ORDER BY Crashes[Month]

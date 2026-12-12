@@ -1,0 +1,118 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "5d7a6ec7e5c64ad0f2d3",
+  "position": {
+    "x": 258,
+    "y": 20,
+    "z": 3000,
+    "height": 450,
+    "width": 990,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "map",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Crashes"
+                    }
+                  },
+                  "Property": "Borough"
+                }
+              },
+              "queryRef": "Crashes.Borough",
+              "nativeQueryRef": "Borough",
+              "active": true
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Crashes"
+                    }
+                  },
+                  "Property": "Borough longitude"
+                }
+              },
+              "queryRef": "Crashes.Borough longitude",
+              "nativeQueryRef": "Borough longitude",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Crashes"
+                    }
+                  },
+                  "Property": "Borough latitude"
+                }
+              },
+              "queryRef": "Crashes.Borough latitude",
+              "nativeQueryRef": "Borough latitude",
+              "active": true
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Crashes"
+                    }
+                  },
+                  "Property": "Mapped crash count"
+                }
+              },
+              "queryRef": "Crashes.Mapped crash count",
+              "nativeQueryRef": "Mapped crash count",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Borough centroids sized by reported crashes'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

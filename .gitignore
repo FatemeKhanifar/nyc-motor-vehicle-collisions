@@ -2,3 +2,5 @@ data/
 output/
 __pycache__/
 .venv/
+.pbi/
+*.abf
