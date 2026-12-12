@@ -8,3 +8,13 @@ ROW (
 EVALUATE
 SUMMARIZECOLUMNS (Crashes[Month], "Reported crashes", [Reported crashes])
 ORDER BY Crashes[Month]
+
+EVALUATE
+VAR HourWeekdayGroups =
+    SUMMARIZECOLUMNS (Crashes[Weekday], Crashes[Hour], "Cell crashes", [Reported crashes])
+RETURN
+    ROW (
+        "Heatmap cells", COUNTROWS (HourWeekdayGroups),
+        "Heatmap total", SUMX (HourWeekdayGroups, [Cell crashes]),
+        "Friday 16:00", CALCULATE ([Reported crashes], Crashes[Weekday] = 5, Crashes[Hour] = 16)
+    )

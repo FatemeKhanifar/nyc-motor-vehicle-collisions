@@ -1,0 +1,61 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "61e08cf200d581e0bd74",
+  "position": {
+    "x": 20,
+    "y": 285,
+    "z": 2000,
+    "height": 285,
+    "width": 225,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Crashes"
+                    }
+                  },
+                  "Property": "Weekday name"
+                }
+              },
+              "queryRef": "Crashes.Weekday name",
+              "nativeQueryRef": "Weekday name",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Weekday name'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

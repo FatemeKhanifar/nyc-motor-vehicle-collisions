@@ -83,6 +83,14 @@
             "summarizeBy": "none",
             "formatString": "0.00",
             "dataCategory": "Longitude"
+          },
+          {
+            "type": "calculated",
+            "name": "Weekday name",
+            "dataType": "string",
+            "expression": "SWITCH(Crashes[Weekday],1,\"Mon\",2,\"Tue\",3,\"Wed\",4,\"Thu\",5,\"Fri\",6,\"Sat\",7,\"Sun\")",
+            "sortByColumn": "Weekday",
+            "summarizeBy": "none"
           }
         ],
         "partitions": [

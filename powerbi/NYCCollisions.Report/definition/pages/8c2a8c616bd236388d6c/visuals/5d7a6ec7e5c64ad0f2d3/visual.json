@@ -10,28 +10,9 @@
     "tabOrder": 3000
   },
   "visual": {
-    "visualType": "map",
+    "visualType": "scatterChart",
     "query": {
       "queryState": {
-        "Category": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Crashes"
-                    }
-                  },
-                  "Property": "Borough"
-                }
-              },
-              "queryRef": "Crashes.Borough",
-              "nativeQueryRef": "Borough",
-              "active": true
-            }
-          ]
-        },
         "X": {
           "projections": [
             {
@@ -88,6 +69,25 @@
               "active": true
             }
           ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Crashes"
+                    }
+                  },
+                  "Property": "Borough"
+                }
+              },
+              "queryRef": "Crashes.Borough",
+              "nativeQueryRef": "Borough",
+              "active": true
+            }
+          ]
         }
       }
     },
@@ -106,7 +106,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Borough centroids sized by reported crashes'"
+                  "Value": "'Borough centroids by longitude and latitude'"
                 }
               }
             }
