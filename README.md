@@ -6,7 +6,7 @@ Analyze the timing, geographic coverage and severity of police-reported NYC cras
 
 The source is NYC Open Data dataset [h9gi-nx95](https://data.cityofnewyork.us/d/h9gi-nx95). See the [federal catalog entry](https://catalog.data.gov/dataset/motor-vehicle-collisions-crashes) for the publisher’s description and the [NYC Open Data terms](https://data.cityofnewyork.us/stories/s/Terms-of-Use/k9k7-3cje). The verified run used an existing local export with file timestamp 5 September 2026. Its exact original retrieval time was unavailable. The extraction manifest records SHA-256 hashes, processing time, row count and date bounds. Raw and normalized extracts stay in the local data directory.
 
-The live Socrata API path was implemented and its pagination was tested with mock responses. The live request was unavailable on the verification machine. Use the local CSV option if the API is unavailable.
+The live Socrata API path was implemented and its pagination was tested with mock responses. The verified run used a saved NYC Open Data export. The CSV option also supports reproducing analyses when the API is unavailable.
 
 | Field | Grain and treatment |
 | --- | --- |
@@ -44,7 +44,7 @@ May had the most reported crashes in the snapshot, with 8,195. Missing borough a
 
 SQL Server reconciled the primary totals to the normalized CSV. Month, borough, and weekday/hour groups also reconciled to all 91,305 crash records.
 
-The case-study framing follows the [Analyst Builder project catalog](https://analystbuilder.com/projects). The extract, SQL verification and [Persian interview guide](INTERVIEW_GUIDE_FA.md) were developed with AI assistance.
+Project framing follows the [Analyst Builder project catalog](https://analystbuilder.com/projects).
 
 ## Power BI report
 
@@ -56,4 +56,4 @@ Power BI Desktop refreshed and ran [verify.dax](powerbi/verify.dax), returning 9
 
 View the genuine Desktop captures for [Timing and severity](docs/screenshots/timing-and-severity.png), [Geography](docs/screenshots/geography.png), and [Weekday and hour](docs/screenshots/weekday-and-hour.png).
 
-This portfolio implementation was developed and verified with AI assistance beginning on 12 December 2026. Its Git history reflects that work and does not include an earlier recovered repository.
+Implementation and verification used AI assistance beginning 12 December 2026.

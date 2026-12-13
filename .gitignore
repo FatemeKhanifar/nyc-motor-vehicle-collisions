@@ -4,3 +4,15 @@ __pycache__/
 .venv/
 .pbi/
 *.abf
+
+# Local credentials, private notes and Power BI workspace state
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+Private_Interview_Preparation/
+INTERVIEW_GUIDE_FA.md
+**/.pbi/
+*.log
