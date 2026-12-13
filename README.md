@@ -52,6 +52,8 @@ Open [NYCCollisions.pbip](powerbi/NYCCollisions.pbip) in standard Power BI Deskt
 
 The weekday and hour page uses a color-scaled matrix for the 168 weekday-hour combinations and includes borough and month slicers. Geography plots five approximate borough centroids in longitude–latitude space and sizes them by reported crashes. UNKNOWN contributes to the bar chart and citywide totals and has no plotted centroid. The optional Online basemap page requires Power BI map visuals to be enabled and access to their map provider. That basemap was disabled on the verification workstation. The report artifact excludes street addresses and event coordinates.
 
-Power BI Desktop refreshed and ran [verify.dax](powerbi/verify.dax), returning 91,305 crashes, 54,024 injuries, 267 fatalities and 91.65% screened coordinate coverage. All twelve monthly DAX counts matched SQL Server. The 168 heatmap cells reconciled to 91,305 and the peak Friday 16:00 cell matched 958. Desktop rendered the timing visuals, the matrix with conditional formatting and all five offline borough points.
+Power BI Desktop refreshed and ran [verify.dax](powerbi/verify.dax), returning 91,305 crashes, 54,024 injuries, 267 fatalities and 91.65% screened coordinate coverage. All twelve monthly DAX counts matched SQL Server. All 168 weekday-hour inputs embedded in the model matched the SQL output. The rendered matrix totals reconciled to 91,305, including the Friday 16:00 peak of 958. Desktop rendered conditional formatting and all five offline borough points.
+
+View the genuine Desktop captures for [Timing and severity](docs/screenshots/timing-and-severity.png), [Geography](docs/screenshots/geography.png), and [Weekday and hour](docs/screenshots/weekday-and-hour.png).
 
 This portfolio implementation was developed and verified with AI assistance beginning on 12 December 2026. Its Git history reflects that work and does not include an earlier recovered repository.
